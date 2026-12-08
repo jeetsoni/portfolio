@@ -1,6 +1,162 @@
 {
-  "updatedAt": "2026-11-05T09:51:03.379Z",
+  "updatedAt": "2026-12-08T15:14:42.221Z",
   "posts": [
+    {
+      "slug": "ai-agent-memory",
+      "title": "AI Agent Memory: What to Store and What to Forget",
+      "url": "https://avestalabs.ai/blog/ai-agent-memory",
+      "description": "AI agent memory lets an agent remember a person between sessions. What long-term memory should store, what to forget, and how to stop memory poisoning.",
+      "published": "2026-12-08T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "AI Guardrails"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/ai-agent-memory/og.webp"
+    },
+    {
+      "slug": "ai-agent-sandbox",
+      "title": "AI Agent Sandbox: What It Isolates and What It Doesn&apos;t",
+      "url": "https://avestalabs.ai/blog/ai-agent-sandbox",
+      "description": "An AI agent sandbox isolates the code an agent runs. What it protects, what runs outside it, what to give it, and how to test agent actions safely.",
+      "published": "2026-12-04T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "AI Guardrails"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/ai-agent-sandbox/og.webp"
+    },
+    {
+      "slug": "mcp-server-security",
+      "title": "MCP Server Security: Risks and a Best Practices Checklist",
+      "url": "https://avestalabs.ai/blog/mcp-server-security",
+      "description": "MCP server security in practice: the main risks, from tool poisoning to over-broad access, and a five-step checklist for connecting AI agents safely.",
+      "published": "2026-12-03T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "AI Guardrails"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/mcp-server-security/og.webp"
+    },
+    {
+      "slug": "ai-agent-rate-limiting",
+      "title": "AI Agent Rate Limiting: Limits per User, Tool and Budget",
+      "url": "https://avestalabs.ai/blog/ai-agent-rate-limiting",
+      "description": "AI agent rate limiting caps the requests, tokens and tool calls an agent uses. Set limits per user, per tool and per budget, and know which ones to wait out.",
+      "published": "2026-11-30T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "AI Guardrails"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/ai-agent-rate-limiting/cover.webp"
+    },
+    {
+      "slug": "ai-agent-infinite-loop",
+      "title": "AI Agent Infinite Loop: How to Detect and Prevent It",
+      "url": "https://avestalabs.ai/blog/ai-agent-infinite-loop",
+      "description": "An AI agent infinite loop repeats the same step and never finishes. Why agents get stuck, how to set a step limit, and how to detect loops in production.",
+      "published": "2026-11-27T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "AI Guardrails"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/ai-agent-infinite-loop/cover.webp"
+    },
+    {
+      "slug": "rag-data-freshness",
+      "title": "RAG Data Freshness: Keep a Knowledge Base Up to Date",
+      "url": "https://avestalabs.ai/blog/rag-data-freshness",
+      "description": "RAG data freshness is how fast a document change reaches an AI agent&apos;s answers. How often to sync, how to catch edits and deletions, and how to spot stale data.",
+      "published": "2026-11-25T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "Analysis"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/rag-data-freshness/cover.webp"
+    },
+    {
+      "slug": "llm-structured-output-validation",
+      "title": "LLM Structured Output Validation: JSON Schema and Retries",
+      "url": "https://avestalabs.ai/blog/llm-structured-output-validation",
+      "description": "LLM structured output validation checks an AI model&apos;s JSON before your systems use it: the schema, your business rules, your records, then a retry.",
+      "published": "2026-11-24T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "AI Guardrails"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/llm-structured-output-validation/cover.webp"
+    },
+    {
+      "slug": "ai-agent-cost-per-task",
+      "title": "AI Agent Cost per Task: How to Calculate and Measure It",
+      "url": "https://avestalabs.ai/blog/ai-agent-cost-per-task",
+      "description": "How to calculate AI agent cost per task: count every model call, retry, tool fee and hand-off to a person, then divide by tasks actually finished.",
+      "published": "2026-11-23T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "Analysis"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/ai-agent-cost-per-task/cover.webp"
+    },
+    {
+      "slug": "ai-call-scoring",
+      "title": "AI Call Scoring: How It Works and How to Check It",
+      "url": "https://avestalabs.ai/blog/ai-call-scoring",
+      "description": "AI call scoring explained: how the AI reads and scores every call, what a call scoring rubric needs, and how to check the scores against your own QA team.",
+      "published": "2026-11-20T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "Analysis"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/ai-call-scoring/cover.webp"
+    },
+    {
+      "slug": "voice-agent-testing",
+      "title": "Voice Agent Testing: Text, Audio and Real Calls",
+      "url": "https://avestalabs.ai/blog/voice-agent-testing",
+      "description": "Voice agent testing for real phone calls: what to test in text, what needs audio, and how to measure live calls by the corrections people make.",
+      "published": "2026-11-19T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "Analysis"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/voice-agent-testing/cover.webp"
+    },
+    {
+      "slug": "ai-agent-permissions",
+      "title": "AI Agent Permissions: Least Privilege for Tools and Data",
+      "url": "https://avestalabs.ai/blog/ai-agent-permissions",
+      "description": "AI agent permissions set which tools an agent can use, what each may change and whose data it sees. How to apply least privilege, with a rule for each tool.",
+      "published": "2026-11-18T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "AI Guardrails"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/ai-agent-permissions/cover.webp"
+    },
+    {
+      "slug": "llm-fallback-strategy",
+      "title": "LLM Fallback Strategy: Retries and Failover for AI Agents",
+      "url": "https://avestalabs.ai/blog/llm-fallback-strategy",
+      "description": "An LLM fallback strategy decides what your AI agent does when its model fails: which errors to retry, when to switch to a backup model and when to stop.",
+      "published": "2026-11-17T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "Analysis"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/llm-fallback-strategy/cover.webp"
+    },
+    {
+      "slug": "detect-hallucinations-rag",
+      "title": "RAG Hallucination Detection: Methods for Production",
+      "url": "https://avestalabs.ai/blog/detect-hallucinations-rag",
+      "description": "RAG hallucination detection for live systems: which checks to run on every answer, which on a sample, and how to tell a search miss from a model hallucination.",
+      "published": "2026-11-16T09:00:00.000Z",
+      "categories": [
+        "Technical",
+        "Analysis"
+      ],
+      "cover": "https://avestalabs.ai/assets/blog/detect-hallucinations-rag/cover.webp"
+    },
     {
       "slug": "prompt-regression-testing",
       "title": "Prompt Regression Testing: Evals Before Every Release",
@@ -15,9 +171,9 @@
     },
     {
       "slug": "ai-agent-tracing",
-      "title": "AI Agent Tracing: What Each Step Should Record",
+      "title": "AI Agent Tracing: What Each Step Should Record and Why",
       "url": "https://avestalabs.ai/blog/ai-agent-tracing",
-      "description": "AI agent tracing records every step an agent takes on one request. What a trace looks like, what each step should record, what to leave out and what to keep.",
+      "description": "AI agent tracing explained: what each step should record, how to trace actions back to users, how to debug a wrong answer, and how to set it up.",
       "published": "2026-11-03T09:00:00.000Z",
       "categories": [
         "Technical",
@@ -51,9 +207,9 @@
     },
     {
       "slug": "redact-pii-before-llm",
-      "title": "How to Redact PII Before LLM Prompts in an AI Agent",
+      "title": "PII Redaction for LLMs: How to Redact PII Before Prompts",
       "url": "https://avestalabs.ai/blog/redact-pii-before-llm",
-      "description": "How to redact PII before LLM calls in an AI agent: where personal information gets in, placeholders that keep answers working, and what the OAIC expects.",
+      "description": "How to redact PII before it reaches an LLM: detection methods, where redaction runs, keeping PII out of traces and memory, and proving it to regulators.",
       "published": "2026-10-29T09:00:00.000Z",
       "categories": [
         "Technical",
@@ -98,9 +254,9 @@
     },
     {
       "slug": "ai-agent-audit-log",
-      "title": "AI Agent Audit Log: A Field-by-Field Checklist",
+      "title": "AI Agent Audit Trail and Audit Log: Field-by-Field Checklist",
       "url": "https://avestalabs.ai/blog/ai-agent-audit-log",
-      "description": "What an AI agent audit log should record for each action: the fields, an example entry, what to leave out, how long to keep it, and a test that proves it works.",
+      "description": "What an AI agent audit trail and audit log should record for each action: the fields, an example, what to leave out, how long to keep it, and a test.",
       "published": "2026-10-23T09:00:00.000Z",
       "categories": [
         "Technical",
@@ -110,9 +266,9 @@
     },
     {
       "slug": "ai-agent-human-approval",
-      "title": "AI Agent Human Approval: Which Actions Require It?",
+      "title": "Human Approval for AI Agents: Which Actions and Platforms",
       "url": "https://avestalabs.ai/blog/ai-agent-human-approval",
-      "description": "AI agent human approval: four questions that show which agent actions must wait for a person, what that person should see, and how to make the rule hold.",
+      "description": "Human approval for AI agents: which actions must wait for a person, which AI platforms support approval before sensitive actions, and how to build it.",
       "published": "2026-10-23T09:00:00.000Z",
       "categories": [
         "Technical",
@@ -124,7 +280,7 @@
       "slug": "oos-investigation-phase-i-vs-phase-ii",
       "title": "OOS investigation: Phase I vs Phase II explained",
       "url": "https://avestalabs.ai/blog/oos-investigation-phase-i-vs-phase-ii",
-      "description": "OOS investigation Phase I vs Phase II under FDA guidance: when a result can be invalidated, retest limits, OOS vs OOT, and testing into compliance.",
+      "description": "OOS investigation Phase I vs Phase II under FDA guidance: a lab checklist, a flowchart, what the report should include, and how to set retest limits.",
       "published": "2026-10-22T11:00:00.000Z",
       "categories": [
         "Analysis",
@@ -136,7 +292,7 @@
       "slug": "revised-schedule-m-self-inspection-checklist",
       "title": "Revised Schedule M self-inspection checklist (2026)",
       "url": "https://avestalabs.ai/blog/revised-schedule-m-self-inspection-checklist",
-      "description": "A Revised Schedule M self-inspection checklist for 2026: the 15 areas to cover, the record that proves each, and how to score CDSCO audit readiness.",
+      "description": "A Revised Schedule M self inspection checklist for 2026, with a free PDF: the 15 areas to cover, the record that proves each, and how to score readiness.",
       "published": "2026-10-22T09:00:00.000Z",
       "categories": [
         "Strategy",

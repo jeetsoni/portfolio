@@ -13,6 +13,18 @@ const nextConfig: NextConfig = {
     // layout-shift prevention.
     unoptimized: true,
   },
+  // The homepage is the 3D room: a static Vite build copied into public/
+  // (room.html, assets/, room/, img/, fonts/). The old home lives at /classic/.
+  async rewrites() {
+    return { beforeFiles: [{ source: "/", destination: "/room.html" }], afterFiles: [], fallback: [] };
+  },
+  async headers() {
+    return [
+      // Vite hashes these file names, so they can be cached for good
+      { source: "/assets/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+      { source: "/room/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] },
+    ];
+  },
   async redirects() {
     return [
       {

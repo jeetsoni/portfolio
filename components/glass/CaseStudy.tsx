@@ -90,7 +90,7 @@ export default function CaseStudy({
       <section className="cs-hero g-sec">
         <div className="cs-hero-grid">
           <div className="cs-hero-copy">
-            <a href="/#work" className="cs-back">
+            <a href="/classic/#work" className="cs-back">
               <ArrowLeft size={16} weight="bold" aria-hidden="true" />
               All work
             </a>

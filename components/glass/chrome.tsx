@@ -12,7 +12,7 @@ const LINKS = [
 
 /** The fixed nav. On the homepage links are in-page anchors; elsewhere they lead back home. */
 export function GlassNav({ onHome = false }: { onHome?: boolean }) {
-  const to = (id: string) => (onHome ? `#${id}` : `/#${id}`);
+  const to = (id: string) => (onHome ? `#${id}` : `/classic/#${id}`);
   return (
     <header className="g-nav">
       <a href={onHome ? "#top" : "/"} className="g-mark">

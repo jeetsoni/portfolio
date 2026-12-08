@@ -1,110 +1,110 @@
 {
-  "updatedAt": "2026-11-05T09:51:02.134Z",
+  "updatedAt": "2026-12-08T15:14:41.699Z",
   "videos": [
     {
-      "id": "cZLGA4VqyvI",
-      "title": "Google Saved Gmail With Tape. Why Tape Still Wins",
+      "id": "-_9Xb2g48ms",
+      "title": "LLMs Explained: What Really Happens When You Ask ChatGPT",
       "short": false,
-      "published": "2026-11-05T09:31:26+00:00",
-      "views": 0
-    },
-    {
-      "id": "2MBaFy9qoAc",
-      "title": "WhatsApp Ran 2 Million Connections on 1 Server",
-      "short": true,
-      "published": "2026-11-05T07:30:50+00:00",
-      "views": 437
-    },
-    {
-      "id": "UbkBE1f2tZk",
-      "title": "11 Lines of Code Broke React and Babel Builds",
-      "short": true,
-      "published": "2026-11-04T15:30:37+00:00",
-      "views": 66
-    },
-    {
-      "id": "I5utcxP1iO8",
-      "title": "A 1996 PC Could Have Beaten Kasparov. Here's How",
-      "short": false,
-      "published": "2026-11-04T09:31:02+00:00",
-      "views": 59
-    },
-    {
-      "id": "Ngt07fXcyWI",
-      "title": "Heartbleed Let Anyone Read a Server's Memory",
-      "short": true,
-      "published": "2026-11-04T07:30:46+00:00",
-      "views": 16
-    },
-    {
-      "id": "jMd5C3tv-xg",
-      "title": "Pokémon GO Hit 50x the Traffic It Planned For",
-      "short": true,
-      "published": "2026-11-03T15:30:23+00:00",
+      "published": "2026-12-08T09:31:25+00:00",
       "views": 10
     },
     {
-      "id": "FrgKY4pB2jI",
-      "title": "GPT-6 Edited 0.016% of an AI's Weights. Math Went 6x",
+      "id": "47KBVU7WAKk",
+      "title": "What Is an AI Agent, Really?",
+      "short": true,
+      "published": "2026-12-08T07:30:26+00:00",
+      "views": 73
+    },
+    {
+      "id": "O2YHtN1GzVw",
+      "title": "OOP Explained: What Really Happens When You Create an Object",
       "short": false,
-      "published": "2026-11-03T09:31:08+00:00",
-      "views": 191
+      "published": "2026-12-07T09:31:27+00:00",
+      "views": 50
     },
     {
-      "id": "6HLh0FDWBds",
-      "title": "Apollo 11's Computer Rebooted 5 Times Mid-Landing",
+      "id": "AvTqBOj8MOk",
+      "title": "Why Is Your Code So Slow?",
       "short": true,
-      "published": "2026-11-03T07:30:23+00:00",
-      "views": 417
+      "published": "2026-12-07T07:31:00+00:00",
+      "views": 1225
     },
     {
-      "id": "eWVtoUYOMAM",
-      "title": "Cloudflare's Lava Lamps Help Make Encryption Keys",
-      "short": true,
-      "published": "2026-11-02T15:30:26+00:00",
-      "views": 249
-    },
-    {
-      "id": "SFKIcxBXkx0",
-      "title": "This Linux Kernel Bug Gave Root From a Few TCP Packets",
+      "id": "OZktgm20ahA",
+      "title": "Prompt Engineering vs Context Engineering, Explained for Developers",
       "short": false,
-      "published": "2026-11-02T09:30:50+00:00",
-      "views": 259
+      "published": "2026-12-06T09:31:15+00:00",
+      "views": 196
     },
     {
-      "id": "9rA7eK9CYNI",
-      "title": "Uber Split the Whole Planet Into Hexagons",
+      "id": "RXJYMzLE2YI",
+      "title": "How Does AI Draw a Picture?",
       "short": true,
-      "published": "2026-11-02T07:30:38+00:00",
-      "views": 998
+      "published": "2026-12-06T07:30:30+00:00",
+      "views": 794
     },
     {
-      "id": "l2XR3JCQhj0",
-      "title": "H.264 Makes Video 380x Smaller. Here's How",
-      "short": true,
-      "published": "2026-11-01T15:30:23+00:00",
-      "views": 1007
-    },
-    {
-      "id": "dSvK9ikfuc8",
-      "title": "This Database Promised \"Full ACID\". Jepsen Found 96 Issues",
+      "id": "aSEzuDXx7FU",
+      "title": "7 Coding Rules Senior Developers Follow (Juniors Learn Too Late)",
       "short": false,
-      "published": "2026-11-01T09:31:02+00:00",
-      "views": 139
+      "published": "2026-12-05T09:31:03+00:00",
+      "views": 224
     },
     {
-      "id": "Jo_hN2F32_I",
-      "title": "Netflix Kills Its Own Servers. On Purpose",
+      "id": "W4i5L8PQ03w",
+      "title": "How Does Your Browser Find Google?",
       "short": true,
-      "published": "2026-11-01T07:30:26+00:00",
-      "views": 751
+      "published": "2026-12-05T07:30:30+00:00",
+      "views": 508
     },
     {
-      "id": "fwBxxO4p69c",
-      "title": "Google Keeps 2 Billion Lines of Code in One Repo",
+      "id": "DObY753yGpo",
+      "title": "APIs Explained: What Really Happens When an App Calls an API",
+      "short": false,
+      "published": "2026-12-04T09:31:09+00:00",
+      "views": 73
+    },
+    {
+      "id": "UT4v9vhnwxw",
+      "title": "Why Does ChatGPT Forget What You Said?",
       "short": true,
-      "published": "2026-10-31T15:30:48+00:00",
-      "views": 858
+      "published": "2026-12-04T07:30:31+00:00",
+      "views": 635
+    },
+    {
+      "id": "DRkubcnYkmA",
+      "title": "Docker Explained: What Really Happens When You Run a Container",
+      "short": false,
+      "published": "2026-12-03T09:31:21+00:00",
+      "views": 118
+    },
+    {
+      "id": "Vg8UruKB6PE",
+      "title": "RAG Explained: How AI Answers From Your Own Documents",
+      "short": false,
+      "published": "2026-12-02T09:31:15+00:00",
+      "views": 99
+    },
+    {
+      "id": "0StTwaP2mK4",
+      "title": "What Does AI Read Before You Type?",
+      "short": true,
+      "published": "2026-12-02T07:30:28+00:00",
+      "views": 409
+    },
+    {
+      "id": "P78_1fXDWnU",
+      "title": "What Exactly Is a Pointer?",
+      "short": true,
+      "published": "2026-12-01T14:08:38+00:00",
+      "views": 312
+    },
+    {
+      "id": "6t96DXPw0Q4",
+      "title": "How a Computer Works: CPU, RAM, Storage and GPU, Finally Clear",
+      "short": false,
+      "published": "2026-12-01T14:06:45+00:00",
+      "views": 136
     }
   ]
 }
