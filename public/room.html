@@ -28,10 +28,8 @@
       gtag('js', new Date())
       gtag('config', 'G-GWRS9013P5')
     </script>
-    <link rel="preload" href="/room/room.glb?v=02ad68f9" as="fetch" crossorigin="anonymous" />
-    <link rel="preload" href="/room/figure.glb?v=b1386afe" as="fetch" crossorigin="anonymous" />
     <style>#poster{z-index:49;background:#0b0a09 50%/cover no-repeat;transition:opacity .9s .2s,visibility 0s 1.2s;position:fixed;inset:0}body.ready #poster{opacity:0;visibility:hidden}</style>
-    <script type="module" crossorigin src="/assets/index-DgGGrSI7.js"></script>
+    <script type="module" crossorigin src="/assets/index-44RpXRQd.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-Dug5Td_S.css">
   </head>
   <body>
@@ -48,8 +46,18 @@
         var q = new URLSearchParams(location.search).get('time')
         if (['morning', 'day', 'evening', 'night'].indexOf(q) >= 0) t = q
         var a = innerWidth < innerHeight ? 'p' : 'l'
-        document.getElementById('poster').style.backgroundImage = 'url(/room/poster_' + t + '_' + a + '.webp)'
+        var src = '/room/poster_' + t + '_' + a + '.webp'
+        var l = document.createElement('link')
+        l.rel = 'preload'; l.as = 'image'; l.href = src; l.fetchPriority = 'high'
+        document.head.appendChild(l)
+        document.getElementById('poster').style.backgroundImage = 'url(' + src + ')'
       })()
+      // start the room and figure downloads right away, after the still (models need every byte, the still comes first)
+      ;['/room/room.glb?v=02ad68f9', '/room/figure.glb?v=b1386afe'].forEach(function (u) {
+        var l = document.createElement('link')
+        l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = u
+        document.head.appendChild(l)
+      })
     </script>
     <div id="root"></div>
     <noscript>
