@@ -3,42 +3,42 @@
   "id": "room",
   "text": "Hey, welcome to my room. I'm Jeet. Come, let me show you around. It only takes a minute.",
   "start": 0.0,
-  "end": 5.29
+  "end": 4.88
  },
  {
   "id": "hello",
   "text": "That's me by the window. And that's Ahmedabad outside, live. The time and the weather out there are real.",
-  "start": 6.19,
-  "end": 12.38
+  "start": 6.13,
+  "end": 11.97
  },
  {
   "id": "work",
   "text": "This is my desk, where most of the building happens. The wide screen shows what I build. Idea to Motion, Orbiray, Redline Agent and AgentOS. And the tall one has my blog and my four channels.",
-  "start": 13.28,
-  "end": 24.17
+  "start": 13.22,
+  "end": 23.78
  },
  {
   "id": "experience",
   "text": "On the shelf, every company I worked at is a book. Pull one out and read the story. That's my Claude certificate. And that helmet is from my Meteor. Click it, you'll see.",
-  "start": 25.07,
-  "end": 34.27
+  "start": 25.03,
+  "end": 33.85
  },
  {
   "id": "skills",
   "text": "This board is what I work with every day. Agents, MCP, RAG, evals, and the full stack under them.",
-  "start": 35.17,
-  "end": 41.09
+  "start": 35.1,
+  "end": 40.84
  },
  {
   "id": "resume",
   "text": "My resume is right here on the table, if you want the short version.",
-  "start": 41.99,
-  "end": 44.97
+  "start": 42.09,
+  "end": 44.75
  },
  {
   "id": "contact",
   "text": "And if you're building an agent that has to hold up with real users, call me. The phone on the desk actually works. Okay, now go explore. Everything you can click tells you something.",
-  "start": 45.87,
-  "end": 55.05
+  "start": 46.0,
+  "end": 54.84
  }
 ]
