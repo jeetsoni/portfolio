@@ -28,10 +28,29 @@
       gtag('js', new Date())
       gtag('config', 'G-GWRS9013P5')
     </script>
-    <script type="module" crossorigin src="/assets/index-cGr2DLlN.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DB8hcXuR.css">
+    <link rel="preload" href="/room/room.glb?v=02ad68f9" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="/room/figure.glb?v=b1386afe" as="fetch" crossorigin="anonymous" />
+    <style>#poster{z-index:49;background:#0b0a09 50%/cover no-repeat;transition:opacity .9s .2s,visibility 0s 1.2s;position:fixed;inset:0}body.ready #poster{opacity:0;visibility:hidden}</style>
+    <script type="module" crossorigin src="/assets/index-DgGGrSI7.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Dug5Td_S.css">
   </head>
   <body>
+    <!-- a still of the first view, painted before any script loads; the live room fades in over it -->
+    <div id="poster"></div>
+    <script>
+      (function () {
+        if (location.hash) return
+        var d = new Date(Date.now() + 330 * 60000), m = d.getUTCHours() * 60 + d.getUTCMinutes()
+        var rise = 430, set = 1080, t = 'night'
+        if (m >= rise - 40 && m < rise + 150) t = 'morning'
+        else if (m >= rise + 150 && m < set - 70) t = 'day'
+        else if (m >= set - 70 && m < set + 35) t = 'evening'
+        var q = new URLSearchParams(location.search).get('time')
+        if (['morning', 'day', 'evening', 'night'].indexOf(q) >= 0) t = q
+        var a = innerWidth < innerHeight ? 'p' : 'l'
+        document.getElementById('poster').style.backgroundImage = 'url(/room/poster_' + t + '_' + a + '.webp)'
+      })()
+    </script>
     <div id="root"></div>
     <noscript>
       <main style="max-width: 640px; margin: 80px auto; padding: 0 24px; font-family: sans-serif; color: #eee">
@@ -39,6 +58,6 @@
         <p>I build AI agents that survive production. Founding engineer of AgentOS at AvestaLabs, Ahmedabad.</p>
         <p>This page is a 3D room and needs JavaScript. <a href="/classic/" style="color: #f2b35e">Open the classic site</a>, read the builds of <a href="/work/idea-to-motion/" style="color: #f2b35e">Idea to Motion</a> and the <a href="/work/dicom-viewer/" style="color: #f2b35e">DICOM viewer</a>, or my <a href="/writing/" style="color: #f2b35e">writing</a>.</p>
       </main>
-    </noscript>
+    </noscript>
   </body>
 </html>
